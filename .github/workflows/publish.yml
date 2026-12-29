@@ -35,8 +35,8 @@ jobs:
         run: |
           mkdir "$RUNNER_TEMP/programs"
           cd "$RUNNER_TEMP/programs"
-          curl -fsSL --retry 3 -O https://github.com/Noiraverse/Noira/releases/latest/download/noira.exe
-          curl -fsSL --retry 3 -O https://github.com/Noiraverse/NoirEngine/releases/latest/download/noir.exe
+          curl -fsSL --retry 3 -O https://github.com/Nolygon/Noira/releases/latest/download/noira.exe
+          curl -fsSL --retry 3 -O https://github.com/Nolygon/NoirEngine/releases/latest/download/noir.exe
           ./noira.exe version
           ./noir.exe --version
           echo "$RUNNER_TEMP/programs" >> "$GITHUB_PATH"

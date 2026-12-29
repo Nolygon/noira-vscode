@@ -8,7 +8,7 @@ const { underline } = require('./mistakes');
 const { firstOf, isForOthers, isLonePart, isProgram } = require('./parts');
 const { NEEDS, build, check, find, isGame, playsGames, rulesIn, takesPrograms } = require('./programs');
 
-const HELP = 'https://github.com/Noiraverse/noira-vscode#install';
+const HELP = 'https://github.com/Nolygon/noira-vscode#install';
 
 /** @param {vscode.ExtensionContext} context */
 function activate(context) {

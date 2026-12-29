@@ -1,6 +1,6 @@
 # Noira for VS Code
 
-VS Code extension for [Noira](https://github.com/Noiraverse/Noira), an AI-first, general-purpose programming language. It also runs the games you write in Noira with [NoirEngine](https://github.com/Noiraverse/NoirEngine).
+VS Code extension for [Noira](https://github.com/Nolygon/Noira), an AI-first, general-purpose programming language. It also runs the games you write in Noira with [NoirEngine](https://github.com/Nolygon/NoirEngine).
 
 - Works with `.na` files. Games can also end in `.noi` or `.noira`.
 - Colors for the whole language, for programs and for games, and a swatch next to each color such as `#4cb05a`.
@@ -19,8 +19,8 @@ code --install-extension noirmoon.noira-vscode
 
 Colors work right away. To check and run your files, install what you need:
 
-- **Noira** 0.2.5 or newer for programs, which have `fn main()`. If yours are from an older Noira, `noira fix` brings them up to date. Get it from its [latest release](https://github.com/Noiraverse/Noira/releases/latest).
-- **NoirEngine** v0.0.219 or newer for games, which have `on tick`. Get it from [its releases](https://github.com/Noiraverse/NoirEngine/releases). It downloads the Noira it needs by itself.
+- **Noira** 0.2.5 or newer for programs, which have `fn main()`. If yours are from an older Noira, `noira fix` brings them up to date. Get it from its [latest release](https://github.com/Nolygon/Noira/releases/latest).
+- **NoirEngine** v0.0.219 or newer for games, which have `on tick`. Get it from [its releases](https://github.com/Nolygon/NoirEngine/releases). It downloads the Noira it needs by itself.
 
 Each is a single file, for Windows only for now. Put it in a folder on your `PATH`, or leave it where it is and set its full path in the [settings](#settings). Windows may warn you, because the files aren't signed.
 
@@ -71,4 +71,4 @@ If the extension is useful to you, you can [sponsor its development on GitHub](h
 
 ## License
 
-[Apache 2.0](https://github.com/Noiraverse/noira-vscode/blob/main/LICENSE)
+[Apache 2.0](https://github.com/Nolygon/noira-vscode/blob/main/LICENSE)
